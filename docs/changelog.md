@@ -4,10 +4,31 @@ All notable changes, updates, and bug fixes for **NexusFlag** are tracked in thi
 
 ---
 
+## v1.2.2
+
+### Maintenance Release
+* Bump python-multipart dependency from `0.0.32` to `0.0.34`.
+
+## v1.2.1
+
+### Maintenance Release
+* Bump pytest-asyncio dependency from `1.4.0` to `1.5.0`.
+
+---
+
+## v1.2.0
+
+### Feature Release
+* Add Rate Limit feature to Login and Submit endpoints.
+
+---
+
 ## v1.1.6
 
 ### Maintenance Release
 * Update python dependency from 3.14-slim to 3.15-slim.
+
+---
 
 ## v1.1.5
 
